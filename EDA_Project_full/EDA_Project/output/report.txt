@@ -1,0 +1,8 @@
+Exploratory Data Analysis Report for the Iris Dataset
+Dataset Overview:
+The Iris dataset consists of 150 samples of iris flowers with four numerical features: sepal length, sepal width, petal length and petal width. Each sample belongs to one of three species: setosa, versicolor or virginica.
+Key Observations:
+- Sepal length varies from 4.3 cm to 7.9 cm.
+- Sepal width ranges from 2.0 cm to 4.4 cm.
+- Petal length spans from 1.0 cm to 6.9 cm, indicating a wider spread than sepal measurements.
+- The strongest correlation among features is between petal_length and petal_width (correlation = 0.96).
